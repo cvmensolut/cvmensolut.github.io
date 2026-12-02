@@ -1,0 +1,1682 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>纯动力vlog一只miko_纯动力vlog一只miko官方视频门户_纯动力vlog一只miko品牌原创内容社区</title>
+<meta name="description" content="纯动力vlog一只miko官方网站，专注记录真实生活与纯动力能量的原创视频品牌门户，聚合vlog正片、创作者社区与品牌故事，持续运营的精品内容平台。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23ff5a3c'/%3E%3Cpath d='M24 18l22 14-22 14z' fill='%23fff5ef'/%3E%3C/svg%3E">
+<style>
+:root{
+  --coral:#ff5a3c;
+  --coral-deep:#e03d1f;
+  --amber:#ffa63d;
+  --cream:#fff5ef;
+  --ink:#241a17;
+  --ink-soft:#5b4a44;
+  --line:#f0ddd4;
+  --card:#ffffff;
+  --shadow:0 14px 34px rgba(224,61,31,.10);
+  --radius:18px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:128px}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  background:var(--cream);
+  color:var(--ink);
+  line-height:1.7;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+.wrap{width:min(1180px,92%);margin:0 auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* ===== 吸顶：公告条 + 页头 ===== */
+.sticky-shell{position:sticky;top:0;z-index:90}
+.notice-bar{
+  background:linear-gradient(90deg,var(--ink) 0%,#3d2a24 60%,var(--coral-deep) 100%);
+  color:#ffe9e1;
+  font-size:13.5px;
+  letter-spacing:.2px;
+}
+.notice-bar .wrap{display:flex;align-items:center;gap:14px;min-height:38px;padding:6px 0;flex-wrap:wrap}
+.notice-tag{
+  flex:none;background:var(--coral);color:#fff;font-size:11.5px;font-weight:700;
+  padding:2px 10px;border-radius:999px;letter-spacing:1px;
+}
+.notice-bar .notice-text{flex:1 1 320px;min-width:0}
+.notice-bar .notice-text strong{color:#fff;font-weight:600}
+.notice-more{flex:none;font-size:12.5px;color:#ffb9a8;border-bottom:1px dashed #ffb9a8}
+.notice-more:hover{color:#fff;border-color:#fff}
+
+.site-header{
+  background:rgba(255,245,239,.94);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:26px;min-height:70px;padding:10px 0}
+.logo{display:flex;align-items:center;gap:11px;flex:none}
+.logo-mark{
+  width:42px;height:42px;border-radius:13px;flex:none;
+  background:radial-gradient(circle at 30% 25%,#ff8a5c,var(--coral));
+  display:grid;place-items:center;box-shadow:0 8px 18px rgba(255,90,60,.32);
+}
+.logo-mark svg{width:19px;height:19px}
+.logo-name{font-size:17.5px;font-weight:800;letter-spacing:.4px;line-height:1.25}
+.logo-sub{font-size:10.5px;color:var(--ink-soft);letter-spacing:2.4px;text-transform:uppercase}
+.main-nav{display:flex;align-items:center;gap:6px;flex:1;flex-wrap:wrap}
+.main-nav a{
+  font-size:14.5px;padding:8px 12px;border-radius:10px;color:var(--ink-soft);
+  font-weight:500;transition:.22s;white-space:nowrap;
+}
+.main-nav a:hover,.main-nav a:focus-visible{color:var(--coral-deep);background:#ffe6dd}
+.header-tools{display:flex;align-items:center;gap:10px;flex:none}
+.search-box{position:relative;display:flex;align-items:center}
+.search-box input{
+  width:196px;padding:9px 36px 9px 14px;border-radius:999px;
+  border:1.5px solid var(--line);background:#fff;font-size:13.5px;color:var(--ink);
+  outline:none;transition:.22s;
+}
+.search-box input:focus{border-color:var(--coral);width:230px;box-shadow:0 0 0 4px rgba(255,90,60,.13)}
+.search-box button{
+  position:absolute;right:5px;width:28px;height:28px;border-radius:50%;
+  display:grid;place-items:center;background:var(--coral);color:#fff;
+}
+.search-box button:hover{background:var(--coral-deep)}
+.search-box svg{width:14px;height:14px}
+.search-hint{
+  position:absolute;top:calc(100% + 8px);left:0;right:0;background:#fff;
+  border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);
+  padding:8px;font-size:13px;display:none;z-index:20;
+}
+.search-hint.show{display:block}
+.search-hint p{padding:7px 10px;border-radius:8px;color:var(--ink-soft);cursor:pointer}
+.search-hint p:hover{background:#fff1eb;color:var(--coral-deep)}
+.search-hint .empty{color:#a08d86;cursor:default}
+.search-hint .empty:hover{background:none;color:#a08d86}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;justify-content:center;
+  padding:11px 22px;border-radius:999px;font-size:14.5px;font-weight:700;
+  transition:.22s;white-space:nowrap;
+}
+.btn-primary{background:var(--coral);color:#fff;box-shadow:0 8px 20px rgba(255,90,60,.28)}
+.btn-primary:hover{background:var(--coral-deep);transform:translateY(-2px)}
+.btn-ghost{border:1.6px solid var(--coral);color:var(--coral-deep);background:transparent}
+.btn-ghost:hover{background:var(--coral);color:#fff}
+.btn-dark{background:var(--ink);color:#fff}
+.btn-dark:hover{background:#3d2a24;transform:translateY(-2px)}
+.nav-toggle{display:none;width:42px;height:42px;border-radius:12px;border:1.5px solid var(--line);background:#fff;place-items:center}
+.nav-toggle svg{width:20px;height:20px}
+
+/* ===== 首屏：左文右侧大图 + 数据条 ===== */
+.hero{padding:52px 0 20px;position:relative;overflow:hidden}
+.hero::before{
+  content:"";position:absolute;width:520px;height:520px;right:-180px;top:-160px;
+  background:radial-gradient(circle,rgba(255,166,61,.28),transparent 66%);border-radius:50%;z-index:0;
+}
+.hero-grid{
+  position:relative;z-index:1;display:grid;
+  grid-template-columns:minmax(0,4.9fr) minmax(0,5.1fr);
+  gap:48px;align-items:center;
+}
+.hero-eyebrow{
+  display:inline-flex;align-items:center;gap:9px;background:#fff;border:1px solid var(--line);
+  padding:6px 15px 6px 8px;border-radius:999px;font-size:12.5px;font-weight:700;color:var(--coral-deep);
+  letter-spacing:.6px;box-shadow:0 4px 14px rgba(224,61,31,.07);margin-bottom:20px;
+}
+.hero-eyebrow .dot{width:8px;height:8px;border-radius:50%;background:var(--coral);box-shadow:0 0 0 4px rgba(255,90,60,.16)}
+h1{
+  font-size:clamp(30px,4.2vw,49px);line-height:1.16;letter-spacing:-.6px;font-weight:900;
+  margin-bottom:18px;
+}
+h1 .hl{
+  color:var(--coral-deep);position:relative;white-space:nowrap;
+  background:linear-gradient(transparent 62%,rgba(255,166,61,.55) 62%);
+}
+.hero-lead{font-size:16.5px;color:var(--ink-soft);max-width:44ch;margin-bottom:22px}
+.hero-lead strong{color:var(--ink);font-weight:700}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:26px}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;
+  border-top:1.5px dashed var(--line);padding-top:20px;
+}
+.hero-stat .num{font-size:23px;font-weight:900;color:var(--coral-deep);line-height:1.2}
+.hero-stat .num span{font-size:13px;font-weight:700;color:var(--ink-soft);margin-left:2px}
+.hero-stat .label{font-size:12.5px;color:var(--ink-soft);margin-top:2px}
+
+.hero-visual{position:relative}
+.hero-frame{
+  border-radius:26px;overflow:hidden;box-shadow:0 26px 60px rgba(224,61,31,.20);
+  border:6px solid #fff;background:#fff;position:relative;
+}
+.hero-frame img{width:100%;height:auto;aspect-ratio:16/11;object-fit:cover}
+.hero-play{
+  position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);
+  width:76px;height:76px;border-radius:50%;background:rgba(255,255,255,.92);
+  display:grid;place-items:center;box-shadow:0 12px 32px rgba(36,26,23,.3);transition:.25s;
+}
+.hero-play:hover{transform:translate(-50%,-50%) scale(1.09);background:var(--coral)}
+.hero-play svg{width:26px;height:26px;margin-left:4px;fill:var(--coral-deep);transition:.25s}
+.hero-play:hover svg{fill:#fff}
+.hero-badge{
+  position:absolute;right:-12px;bottom:26px;background:var(--ink);color:#fff;
+  padding:12px 18px;border-radius:16px;box-shadow:0 16px 34px rgba(36,26,23,.3);
+  font-size:12.5px;line-height:1.35;
+}
+.hero-badge b{display:block;font-size:16px;color:var(--amber);letter-spacing:.5px}
+.hero-caption{
+  margin-top:14px;font-size:12.5px;color:var(--ink-soft);display:flex;gap:8px;align-items:center;
+}
+.hero-caption::before{content:"";width:22px;height:2px;background:var(--coral);flex:none}
+
+/* ===== 通用板块 ===== */
+.section{padding:62px 0 10px}
+.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:32px;flex-wrap:wrap}
+.section-title-wrap{min-width:0}
+.kicker{
+  display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:800;
+  letter-spacing:2.4px;color:var(--coral-deep);text-transform:uppercase;margin-bottom:8px;
+}
+.kicker::before{content:"";width:26px;height:2px;background:var(--coral);border-radius:2px}
+h2{font-size:clamp(23px,2.9vw,32px);font-weight:900;letter-spacing:-.4px;line-height:1.28}
+.section-desc{font-size:14px;color:var(--ink-soft);margin-top:8px;max-width:56ch}
+.section-link{font-size:14px;font-weight:700;color:var(--coral-deep);display:inline-flex;align-items:center;gap:6px;border-bottom:1.5px solid transparent;transition:.2s;padding-bottom:2px}
+.section-link:hover{border-color:var(--coral-deep);gap:10px}
+
+/* ===== 关键词解析（深度解析） ===== */
+.analysis{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:52px;padding:64px 0}
+.analysis-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.85fr);gap:48px}
+.analysis-aside{position:relative}
+.analysis-aside h2{margin-bottom:14px}
+.analysis-aside p{font-size:14.5px;color:var(--ink-soft);margin-bottom:22px}
+.analysis-toc{display:flex;flex-direction:column;gap:4px;border-left:2px solid var(--line);padding-left:18px}
+.analysis-toc a{font-size:14px;color:var(--ink-soft);padding:5px 0;transition:.2s}
+.analysis-toc a:hover{color:var(--coral-deep);transform:translateX(4px)}
+.analysis-body h3{font-size:19.5px;font-weight:800;margin:0 0 12px;line-height:1.4;display:flex;gap:11px;align-items:baseline}
+.analysis-body h3 .idx{
+  flex:none;font-size:12px;font-weight:800;color:#fff;background:var(--coral);
+  width:26px;height:26px;border-radius:8px;display:grid;place-items:center;letter-spacing:0;
+}
+.analysis-body article{margin-bottom:34px}
+.analysis-body p{font-size:15px;color:var(--ink-soft);margin-bottom:12px}
+.analysis-body p strong{color:var(--ink);font-weight:700}
+.analysis-quote{
+  background:var(--cream);border-left:4px solid var(--amber);border-radius:0 12px 12px 0;
+  padding:16px 20px;font-size:14.5px;color:var(--ink);margin:16px 0;
+}
+.analysis-quote b{color:var(--coral-deep)}
+
+/* ===== 焦点内容 + 视频流 ===== */
+.feature-grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:34px;align-items:start}
+.feature-main{
+  background:#fff;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);
+}
+.feature-main .media{position:relative;overflow:hidden}
+.feature-main img{width:100%;aspect-ratio:16/9;object-fit:cover;transition:.5s}
+.feature-main:hover img{transform:scale(1.04)}
+.tag-float{
+  position:absolute;left:14px;top:14px;background:rgba(36,26,23,.82);color:#fff;
+  font-size:11.5px;font-weight:700;padding:5px 12px;border-radius:999px;letter-spacing:.6px;
+}
+.feature-body{padding:24px 26px 26px}
+.feature-body h3{font-size:21px;font-weight:800;line-height:1.4;margin-bottom:10px}
+.feature-body h3:hover{color:var(--coral-deep);cursor:pointer}
+.feature-body p{font-size:14.5px;color:var(--ink-soft);margin-bottom:16px}
+.meta-row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;font-size:12.5px;color:var(--ink-soft);margin-bottom:16px}
+.chip{background:#fff1eb;color:var(--coral-deep);padding:3px 11px;border-radius:999px;font-weight:700;font-size:12px}
+.meta-row .author{font-weight:700;color:var(--ink)}
+.entry-list{display:flex;flex-direction:column;gap:14px}
+.entry{
+  background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 18px;
+  display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;transition:.24s;
+}
+.entry:hover{border-color:#ffc4b1;box-shadow:0 10px 26px rgba(224,61,31,.10);transform:translateY(-2px)}
+.entry h4{font-size:15.5px;font-weight:800;margin-bottom:5px;line-height:1.45}
+.entry h4:hover{color:var(--coral-deep);cursor:pointer}
+.entry p{font-size:13px;color:var(--ink-soft);margin-bottom:9px}
+.entry-meta{display:flex;gap:12px;flex-wrap:wrap;font-size:11.5px;color:#94807a}
+.entry-meta b{color:var(--ink-soft);font-weight:700}
+.entry-cover{
+  width:92px;flex:none;border-radius:12px;overflow:hidden;background:#ffe6dd;
+}
+.entry-cover img{width:100%;height:100%;min-height:70px;aspect-ratio:4/3;object-fit:cover}
+.entry-no-cover{display:block}
+
+/* ===== 数据榜单 ===== */
+.chart-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.chart-col{background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px 22px 18px}
+.chart-col h3{font-size:16px;font-weight:800;display:flex;align-items:center;gap:9px;margin-bottom:16px}
+.chart-col h3 .badge{
+  width:26px;height:26px;border-radius:8px;display:grid;place-items:center;font-size:12px;color:#fff;flex:none;
+}
+.chart-col:nth-child(1) h3 .badge{background:var(--coral)}
+.chart-col:nth-child(2) h3 .badge{background:var(--amber)}
+.chart-col:nth-child(3) h3 .badge{background:var(--ink)}
+.chart-list{display:flex;flex-direction:column;gap:2px}
+.chart-item{display:flex;gap:11px;align-items:baseline;padding:9px 0;border-bottom:1px dashed var(--line);font-size:13.5px;transition:.2s}
+.chart-item:last-child{border-bottom:none}
+.chart-item:hover{color:var(--coral-deep)}
+.rank{font-size:13px;font-weight:900;color:#c4b3ac;width:18px;flex:none;font-variant-numeric:tabular-nums}
+.chart-item:nth-child(-n+3) .rank{color:var(--coral-deep)}
+.chart-item .t{flex:1;min-width:0;font-weight:500;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.chart-item .v{font-size:11.5px;color:#a08d86;flex:none;font-variant-numeric:tabular-nums}
+
+/* ===== 专题/企划 ===== */
+.topic-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.topic-card{
+  background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;
+  display:flex;flex-direction:column;transition:.26s;
+}
+.topic-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.topic-card.wide{grid-column:span 3;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}
+.topic-media{position:relative}
+.topic-media img{width:100%;height:100%;aspect-ratio:16/10;object-fit:cover}
+.topic-status{
+  position:absolute;left:12px;top:12px;font-size:11px;font-weight:800;padding:4px 11px;
+  border-radius:999px;background:var(--amber);color:#4a2a06;letter-spacing:.4px;
+}
+.topic-status.live{background:#5fc26a;color:#0b3d12}
+.topic-body{padding:20px 22px 22px;flex:1;display:flex;flex-direction:column}
+.topic-body h3{font-size:17px;font-weight:800;margin-bottom:8px;line-height:1.4}
+.topic-body .desc{font-size:13.5px;color:var(--ink-soft);margin-bottom:14px}
+.topic-items{display:flex;flex-direction:column;gap:7px;margin-bottom:14px}
+.topic-items a{font-size:13px;color:var(--ink-soft);display:flex;gap:8px;align-items:baseline;line-height:1.5}
+.topic-items a::before{content:"·";color:var(--coral);font-weight:900;flex:none}
+.topic-items a:hover{color:var(--coral-deep)}
+.topic-foot{margin-top:auto;font-size:12px;color:#a08d86;display:flex;justify-content:space-between;align-items:center;padding-top:12px;border-top:1px dashed var(--line)}
+.topic-foot b{color:var(--coral-deep)}
+
+/* ===== 创作者 ===== */
+.author-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.author-card{
+  background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px;
+  display:grid;grid-template-columns:66px minmax(0,1fr);gap:16px;transition:.24s;
+}
+.author-card:hover{border-color:#ffc4b1;box-shadow:0 12px 28px rgba(224,61,31,.10)}
+.avatar{
+  width:66px;height:66px;border-radius:19px;display:grid;place-items:center;
+  font-size:25px;font-weight:900;color:#fff;flex:none;letter-spacing:-1px;
+}
+.a1{background:linear-gradient(135deg,#ff8a5c,#e03d1f)}
+.a2{background:linear-gradient(135deg,#ffb547,#e07b1f)}
+.a3{background:linear-gradient(135deg,#3f3a58,#6b5f9e)}
+.a4{background:linear-gradient(135deg,#31a97c,#1c7a56)}
+.author-name{font-size:16px;font-weight:800;margin-bottom:3px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.author-name .v{font-size:10.5px;font-weight:800;color:var(--coral-deep);background:#fff1eb;padding:2px 7px;border-radius:6px;letter-spacing:.4px}
+.author-field{font-size:12.5px;color:var(--coral-deep);font-weight:700;margin-bottom:7px}
+.author-bio{font-size:13px;color:var(--ink-soft);line-height:1.66;margin-bottom:10px}
+.author-stats{display:flex;gap:16px;font-size:12px;color:#a08d86}
+.author-stats b{color:var(--ink);font-weight:800;font-variant-numeric:tabular-nums}
+.author-more{margin-top:10px;font-size:12.5px;font-weight:700;color:var(--coral-deep);border-bottom:1px dashed transparent;width:fit-content}
+.author-more:hover{border-color:var(--coral-deep)}
+
+/* ===== 短评列表 ===== */
+.comment-panel{background:#fff;border:1px solid var(--line);border-radius:22px;padding:8px 26px}
+.comment-summary{
+  display:flex;gap:26px;align-items:center;padding:20px 0 18px;border-bottom:1px solid var(--line);flex-wrap:wrap;
+}
+.score-big{font-size:44px;font-weight:900;color:var(--coral-deep);line-height:1;letter-spacing:-2px}
+.score-big span{font-size:14px;color:#a08d86;font-weight:600;letter-spacing:0;margin-left:4px}
+.score-desc{font-size:12.5px;color:var(--ink-soft)}
+.stars{color:var(--amber);font-size:15px;letter-spacing:2px}
+.comment-list{display:flex;flex-direction:column}
+.comment-item{padding:18px 0;border-bottom:1px dashed var(--line);display:grid;grid-template-columns:42px minmax(0,1fr);gap:14px}
+.comment-item:last-child{border-bottom:none}
+.c-avatar{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;font-size:15px;font-weight:800;color:#fff}
+.c-head{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin-bottom:4px}
+.c-name{font-size:13.5px;font-weight:800}
+.c-time{font-size:11.5px;color:#a08d86}
+.c-text{font-size:14px;color:var(--ink-soft);line-height:1.72}
+.c-text b{color:var(--ink)}
+.c-tools{display:flex;gap:16px;margin-top:8px;font-size:12px;color:#a08d86}
+.c-tools button{font-size:12px;color:#a08d86;display:inline-flex;gap:5px;align-items:center;transition:.18s}
+.c-tools button:hover,.c-tools button.liked{color:var(--coral-deep)}
+.c-tools svg{width:13px;height:13px}
+
+/* ===== 图文索引 ===== */
+.index-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.index-item{
+  display:grid;grid-template-columns:150px minmax(0,1fr);gap:18px;background:#fff;
+  border:1px solid var(--line);border-radius:18px;padding:14px;transition:.24s;
+}
+.index-item:hover{box-shadow:0 12px 28px rgba(224,61,31,.10);transform:translateY(-2px)}
+.index-item img{width:100%;height:100%;min-height:104px;aspect-ratio:4/3;object-fit:cover;border-radius:12px}
+.index-item h3{font-size:15.5px;font-weight:800;margin-bottom:6px;line-height:1.45}
+.index-item p{font-size:13px;color:var(--ink-soft);margin-bottom:8px}
+.index-tag{font-size:11.5px;font-weight:700;color:var(--coral-deep);background:#fff1eb;padding:3px 10px;border-radius:999px;display:inline-block}
+
+/* ===== 故事随笔 ===== */
+.story-band{background:var(--ink);color:#f6e8e2;padding:66px 0;margin-top:64px;border-radius:0}
+.story-band .kicker{color:var(--amber)}
+.story-band .kicker::before{background:var(--amber)}
+.story-band h2{color:#fff}
+.story-band .section-desc{color:#c7b2aa}
+.story-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:38px;align-items:start;margin-top:8px}
+.story-lead h3{font-size:24px;font-weight:800;color:#fff;line-height:1.4;margin-bottom:14px}
+.story-lead p{font-size:15px;color:#c7b2aa;margin-bottom:14px}
+.story-lead img{border-radius:16px;margin-top:8px;aspect-ratio:16/8;object-fit:cover;width:100%}
+.story-side{display:flex;flex-direction:column;gap:14px}
+.story-mini{border-left:2px solid #4d3a34;padding:2px 0 2px 16px}
+.story-mini h4{font-size:15px;font-weight:800;color:#fff;margin-bottom:5px;line-height:1.5}
+.story-mini p{font-size:13px;color:#c7b2aa}
+.story-mini span{font-size:11.5px;color:#8d7a73;display:block;margin-top:5px}
+
+/* ===== 企业动态 & 合作 & FAQ ===== */
+.two-col{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:34px;align-items:start}
+.panel{background:#fff;border:1px solid var(--line);border-radius:20px;padding:26px}
+.panel h3.panel-title{font-size:17px;font-weight:800;margin-bottom:18px;display:flex;align-items:center;gap:9px}
+.panel h3.panel-title::before{content:"";width:4px;height:17px;border-radius:2px;background:var(--coral);flex:none}
+.news-list{display:flex;flex-direction:column;gap:2px}
+.news-item{display:grid;grid-template-columns:78px minmax(0,1fr);gap:14px;padding:13px 0;border-bottom:1px dashed var(--line);transition:.2s}
+.news-item:last-child{border-bottom:none}
+.news-item:hover h4{color:var(--coral-deep)}
+.news-date{font-size:12px;color:#a08d86;font-variant-numeric:tabular-nums;font-weight:600;padding-top:2px}
+.news-item h4{font-size:14px;font-weight:700;margin-bottom:4px;line-height:1.5}
+.news-item p{font-size:12.5px;color:var(--ink-soft)}
+.partner-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.partner-item{
+  border:1px solid var(--line);border-radius:14px;padding:14px 16px;font-size:13.5px;font-weight:700;
+  color:var(--ink-soft);display:flex;align-items:center;gap:10px;transition:.2s;background:var(--cream);
+}
+.partner-item:hover{border-color:#ffc4b1;color:var(--coral-deep);background:#fff1eb}
+.partner-item .dot{width:9px;height:9px;border-radius:3px;background:var(--coral);flex:none}
+.partner-item:nth-child(2) .dot{background:var(--amber)}
+.partner-item:nth-child(3) .dot{background:#31a97c}
+.partner-item:nth-child(4) .dot{background:#6b5f9e}
+.faq-list{display:flex;flex-direction:column;gap:10px}
+details{background:#fff;border:1px solid var(--line);border-radius:13px;overflow:hidden;transition:.2s}
+details[open]{border-color:#ffc4b1;box-shadow:0 8px 20px rgba(224,61,31,.08)}
+summary{
+  padding:14px 18px;font-size:14px;font-weight:700;cursor:pointer;list-style:none;
+  display:flex;justify-content:space-between;gap:14px;align-items:center;line-height:1.5;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--coral);font-size:19px;font-weight:400;flex:none;line-height:1;transition:.2s}
+details[open] summary::after{content:"−"}
+details[open] summary{color:var(--coral-deep)}
+details p{padding:0 18px 16px;font-size:13.5px;color:var(--ink-soft);line-height:1.75}
+
+/* ===== 投稿 / 联系 CTA ===== */
+.cta-band{
+  margin-top:64px;background:linear-gradient(120deg,#ff6f4d 0%,var(--coral) 42%,#ff9a3d 100%);
+  border-radius:28px;padding:52px 48px;color:#fff;position:relative;overflow:hidden;
+}
+.cta-band::after{
+  content:"";position:absolute;right:-90px;top:-90px;width:320px;height:320px;border-radius:50%;
+  background:rgba(255,255,255,.14);
+}
+.cta-band::before{
+  content:"";position:absolute;right:110px;bottom:-120px;width:240px;height:240px;border-radius:50%;
+  background:rgba(255,255,255,.10);
+}
+.cta-inner{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.4fr) auto;gap:30px;align-items:center}
+.cta-band h2{font-size:clamp(24px,3vw,33px);color:#fff;margin-bottom:10px}
+.cta-band p{font-size:15px;color:#ffe9e1;max-width:52ch}
+.cta-btns{display:flex;gap:12px;flex-wrap:wrap}
+.cta-btns .btn-ghost{border-color:#fff;color:#fff}
+.cta-btns .btn-ghost:hover{background:#fff;color:var(--coral-deep)}
+
+/* ===== 页脚 ===== */
+.site-footer{background:var(--ink);color:#bda9a2;padding:56px 0 26px;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:minmax(0,1.6fr) repeat(3,minmax(0,1fr));gap:38px;padding-bottom:38px;border-bottom:1px solid #3d2a24}
+.footer-brand .logo-name{color:#fff}
+.footer-brand p{font-size:13.5px;line-height:1.8;margin:16px 0 18px;color:#bda9a2;max-width:36ch}
+.footer-badges{display:flex;gap:10px;flex-wrap:wrap}
+.footer-badges span{font-size:11.5px;border:1px solid #4a3530;border-radius:999px;padding:4px 12px;color:#d3bfb8}
+.footer-col h4{font-size:14px;color:#fff;font-weight:800;margin-bottom:14px}
+.footer-col a{display:block;font-size:13px;color:#bda9a2;padding:4px 0;transition:.2s}
+.footer-col a:hover{color:var(--amber)}
+.footer-bottom{padding-top:22px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:12.5px;color:#8d7a73}
+.footer-bottom .links{display:flex;gap:16px;flex-wrap:wrap}
+.footer-bottom a:hover{color:var(--amber)}
+
+/* ===== 弹窗 / Toast ===== */
+.toast{
+  position:fixed;left:50%;bottom:36px;transform:translate(-50%,26px);z-index:200;
+  background:var(--ink);color:#fff;padding:12px 22px;border-radius:999px;font-size:13.5px;
+  box-shadow:0 16px 38px rgba(0,0,0,.28);opacity:0;pointer-events:none;transition:.3s;max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(36,26,23,.55);backdrop-filter:blur(4px);z-index:150;
+  display:none;align-items:center;justify-content:center;padding:20px;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:22px;width:min(560px,100%);max-height:88vh;overflow:auto;
+  box-shadow:0 30px 80px rgba(0,0,0,.3);animation:pop .26s ease;
+}
+@keyframes pop{from{opacity:0;transform:translateY(16px) scale(.97)}to{opacity:1;transform:none}}
+.modal-head{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 26px;border-bottom:1px solid var(--line)}
+.modal-head h3{font-size:17px;font-weight:800}
+.modal-close{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:var(--cream);font-size:18px;color:var(--ink-soft);transition:.2s}
+.modal-close:hover{background:#ffe6dd;color:var(--coral-deep)}
+.modal-body{padding:22px 26px 26px;font-size:14px;color:var(--ink-soft)}
+.modal-body .form-row{margin-bottom:14px}
+.modal-body label{display:block;font-size:12.5px;font-weight:700;color:var(--ink);margin-bottom:6px}
+.modal-body input,.modal-body textarea,.modal-body select{
+  width:100%;padding:11px 14px;border:1.5px solid var(--line);border-radius:11px;font-size:14px;
+  font-family:inherit;outline:none;transition:.2s;background:#fff;color:var(--ink);
+}
+.modal-body input:focus,.modal-body textarea:focus,.modal-body select:focus{border-color:var(--coral);box-shadow:0 0 0 4px rgba(255,90,60,.12)}
+.modal-body textarea{min-height:96px;resize:vertical}
+.share-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:6px}
+.share-row button{
+  flex:1 1 0;min-width:110px;padding:13px;border-radius:13px;border:1px solid var(--line);
+  font-size:13.5px;font-weight:700;background:var(--cream);transition:.2s;
+}
+.share-row button:hover{background:#fff1eb;border-color:#ffc4b1;color:var(--coral-deep);transform:translateY(-2px)}
+.modal-note{font-size:12px;color:#a08d86;margin-top:14px;line-height:1.65}
+
+/* 回到顶部 */
+.back-top{
+  position:fixed;right:22px;bottom:24px;width:48px;height:48px;border-radius:14px;
+  background:var(--ink);color:#fff;display:grid;place-items:center;z-index:120;
+  box-shadow:0 12px 30px rgba(36,26,23,.3);opacity:0;pointer-events:none;transition:.28s;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{background:var(--coral);transform:translateY(-3px)}
+.back-top svg{width:19px;height:19px}
+
+/* 响应式 */
+@media(max-width:1080px){
+  .main-nav{gap:2px}
+  .main-nav a{padding:8px 9px;font-size:13.5px}
+  .chart-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+}
+@media(max-width:960px){
+  html{scroll-padding-top:112px}
+  .hero-grid{grid-template-columns:1fr;gap:34px}
+  .hero-visual{order:-1}
+  .analysis-grid{grid-template-columns:1fr;gap:30px}
+  .feature-grid{grid-template-columns:1fr}
+  .topic-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .topic-card.wide{grid-column:span 2;grid-template-columns:1fr}
+  .chart-grid{grid-template-columns:1fr}
+  .story-grid{grid-template-columns:1fr}
+  .two-col{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr;gap:28px}
+  .cta-inner{grid-template-columns:1fr}
+  .main-nav{
+    display:none;position:absolute;top:100%;left:0;right:0;background:#fff;
+    flex-direction:column;align-items:stretch;padding:12px 5%;gap:2px;
+    border-bottom:1px solid var(--line);box-shadow:0 18px 30px rgba(36,26,23,.10);
+  }
+  .main-nav.open{display:flex}
+  .main-nav a{padding:12px 14px;font-size:15px;border-radius:10px}
+  .nav-toggle{display:grid}
+  .header-inner{position:relative}
+  .header-tools{flex:1;justify-content:flex-end}
+  .search-box input{width:150px}
+  .search-box input:focus{width:180px}
+}
+@media(max-width:760px){
+  .notice-bar .wrap{gap:8px;font-size:12.5px;padding:8px 0}
+  .header-inner{gap:12px}
+  .logo-name{font-size:15.5px}
+  .logo-sub{display:none}
+  .header-tools .btn-primary{display:none}
+  .hero{padding-top:34px}
+  .hero-stats{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+  .hero-stat .num{font-size:19px}
+  .hero-stat .label{font-size:11.5px}
+  .hero-badge{right:8px;bottom:14px;padding:9px 13px}
+  .section{padding-top:46px}
+  .author-grid{grid-template-columns:1fr}
+  .index-grid{grid-template-columns:1fr}
+  .topic-grid{grid-template-columns:1fr}
+  .topic-card.wide{grid-column:span 1}
+  .partner-grid{grid-template-columns:1fr 1fr}
+  .comment-panel{padding:6px 18px}
+  .cta-band{padding:36px 24px;border-radius:22px;margin-top:46px}
+  .story-band{padding:46px 0;margin-top:46px}
+  .analysis{padding:46px 0}
+  .footer-grid{grid-template-columns:1fr 1fr;gap:24px}
+  .footer-brand{grid-column:span 2}
+  .index-item{grid-template-columns:110px minmax(0,1fr);gap:12px}
+}
+@media(max-width:520px){
+  .entry{grid-template-columns:1fr}
+  .entry-cover{width:100%;order:-1}
+  .entry-cover img{aspect-ratio:16/9}
+  .hero-actions .btn{flex:1 1 auto}
+  .author-card{grid-template-columns:54px minmax(0,1fr);gap:13px;padding:18px}
+  .avatar{width:54px;height:54px;border-radius:15px;font-size:20px}
+  .footer-grid{grid-template-columns:1fr}
+  .footer-brand{grid-column:span 1}
+  .comment-item{grid-template-columns:34px minmax(0,1fr);gap:10px}
+  .c-avatar{width:34px;height:34px;border-radius:10px;font-size:13px}
+  .search-box input{width:120px}
+  .search-box input:focus{width:150px}
+}
+@media(prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- ===== S1 公告条 + 页头（吸顶） ===== -->
+<div class="sticky-shell">
+  <div class="notice-bar" role="region" aria-label="站点公告">
+    <div class="wrap">
+      <span class="notice-tag">官方发布</span>
+      <p class="notice-text"><strong>「纯动力晨跑十二时辰」第 3 集已上线</strong>，同步更新 11 月创作者激励名单与冬季打卡挑战报名入口。</p>
+      <a class="notice-more" href="#news">查看动态 →</a>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="#top" aria-label="纯动力vlog一只miko 官方网站首页">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M8 5l11 7-11 7z" fill="#fff"/></svg>
+        </span>
+        <span>
+          <span class="logo-name">纯动力vlog一只miko</span>
+          <span class="logo-sub">Official Video Portal</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="主导航">
+        <a href="#analyze">品牌解析</a>
+        <a href="#featured">精选内容</a>
+        <a href="#topics">专题企划</a>
+        <a href="#creators">创作者</a>
+        <a href="#voices">用户口碑</a>
+        <a href="#news">企业动态</a>
+        <a href="#faq">常见问答</a>
+      </nav>
+
+      <div class="header-tools">
+        <div class="search-box">
+          <label class="sr-only" for="siteSearch">搜索视频内容</label>
+          <input id="siteSearch" type="search" placeholder="搜索视频 / 创作者" autocomplete="off">
+          <button id="searchBtn" type="button" aria-label="搜索">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg>
+          </button>
+          <div class="search-hint" id="searchHint" aria-live="polite"></div>
+        </div>
+        <button class="btn btn-primary" type="button" data-open="submitModal">投稿入口</button>
+        <button class="nav-toggle" id="navToggle" type="button" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+</div>
+
+<main id="top">
+
+  <!-- ===== S2 品牌首屏 ===== -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="hero-eyebrow"><span class="dot"></span>纯动力vlog一只miko 官方网站 · 品牌直营</span>
+        <h1 id="heroTitle">纯动力vlog一只miko<br><span class="hl">真实生活的纯动力影像</span></h1>
+        <p class="hero-lead">作为国内持续深耕生活方式影像的原创视频品牌，我们以<strong>一只miko</strong>的镜头为原点，用高清正版内容记录晨跑、通勤、烹饪与城市漫游中的细小能量，为创作者与企业搭建高品质内容生态。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#featured">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5l12 7-12 7z"/></svg>
+            观看本期正片
+          </a>
+          <button class="btn btn-ghost" type="button" data-open="submitModal">成为共创创作者</button>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat"><div class="num" data-count="1260">0<span>+</span></div><div class="label">原创高清正片</div></div>
+          <div class="hero-stat"><div class="num" data-count="48">0<span>万</span></div><div class="label">社区创作者关注</div></div>
+          <div class="hero-stat"><div class="num" data-count="7">0<span>年</span></div><div class="label">品牌持续运营</div></div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-frame">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 550'%3E%3Cdefs%3E%3ClinearGradient id='sky' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23ffc89b'/%3E%3Cstop offset='.55' stop-color='%23ff7a52'/%3E%3Cstop offset='1' stop-color='%23e03d1f'/%3E%3C/linearGradient%3E%3ClinearGradient id='road' x1='0' y1='0' x2='1' y2='0'%3E%3Cstop offset='0' stop-color='%233d2a24'/%3E%3Cstop offset='1' stop-color='%23241a17'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='550' fill='url(%23sky)'/%3E%3Ccircle cx='610' cy='140' r='72' fill='%23fff2d8' opacity='.85'/%3E%3Cpath d='M0 330 L150 250 L300 320 L460 220 L620 300 L800 240 L800 550 L0 550 Z' fill='%23c9462a' opacity='.55'/%3E%3Cpath d='M0 390 L200 330 L390 392 L560 320 L800 380 L800 550 L0 550 Z' fill='%238a3320' opacity='.6'/%3E%3Cpath d='M300 550 L420 360 L470 360 L560 550 Z' fill='url(%23road)'/%3E%3Cg fill='%23fff5ef' opacity='.92'%3E%3Crect x='410' y='400' width='10' height='34' rx='4'/%3E%3Crect x='414' y='452' width='10' height='28' rx='4'/%3E%3Crect x='418' y='498' width='10' height='22' rx='4'/%3E%3C/g%3E%3Cg%3E%3Ccircle cx='378' cy='330' r='15' fill='%23241a17'/%3E%3Cpath d='M368 348 q10 -10 20 0 l6 40 -32 0 z' fill='%23241a17'/%3E%3Cpath d='M362 356 l-20 16 M394 356 l20 -18' stroke='%23241a17' stroke-width='7' stroke-linecap='round'/%3E%3Cpath d='M371 388 l-10 44 M385 388 l12 44' stroke='%23241a17' stroke-width='8' stroke-linecap='round'/%3E%3C/g%3E%3Cg fill='%23fff5ef' opacity='.9'%3E%3Ccircle cx='120' cy='120' r='4'/%3E%3Ccircle cx='200' cy='80' r='3'/%3E%3Ccircle cx='260' cy='150' r='5'/%3E%3Ccircle cx='90' cy='200' r='3'/%3E%3C/g%3E%3C/svg%3E" alt="纯动力vlog一只miko 品牌主视觉：晨光公路上一只miko奔跑的身影">
+          <button class="hero-play" type="button" aria-label="播放品牌主视觉短片" data-open="playModal">
+            <svg viewBox="0 0 24 24"><path d="M8 5l12 7-12 7z"/></svg>
+          </button>
+        </div>
+        <div class="hero-badge"><b>EP.03 / 晨跑十二时辰</b>冬季更新中 · 每周四 20:00</div>
+        <p class="hero-caption">首屏主视觉由品牌影像组实景拍摄，讲述一个人、一条路与持续奔跑的纯动力。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== M15 关键词解析（800字以上） ===== -->
+  <section class="analysis" id="analyze" aria-labelledby="analyzeTitle">
+    <div class="wrap analysis-grid">
+      <aside class="analysis-aside">
+        <span class="kicker">品牌深度解析</span>
+        <h2 id="analyzeTitle">读懂纯动力vlog一只miko的内容底色</h2>
+        <p>我们把品牌拆成四个可被理解的部分：动力来源、影像语言、社区关系与长期主义。这既是官方对外的表达，也是创作者加入前最该读的一页。</p>
+        <nav class="analysis-toc" aria-label="解析目录">
+          <a href="#a1">01 · 纯动力从哪里来</a>
+          <a href="#a2">02 · 一只miko 的影像语言</a>
+          <a href="#a3">03 · 社区与创作者的关系</a>
+          <a href="#a4">04 · 垂直领域的长期主义</a>
+        </nav>
+      </aside>
+
+      <div class="analysis-body">
+        <article id="a1">
+          <h3><span class="idx">01</span>纯动力从哪里来：一套可重复的日常能量系统</h3>
+          <p>「纯动力」不是一句口号，而是一套被反复验证的日常能量系统。品牌最早源于一只miko在清晨五点半的一段自拍：天光刚亮，街道安静，摄像机记录下跑者呼吸、鞋底落地和远处早点摊的第一缕蒸汽。那段素材后来成为纯动力vlog一只miko 的第一条正片，也确立了品牌的叙事逻辑——<strong>不追求戏剧性的高光，而关注那些能被普通人复刻的微小坚持</strong>。因此在官方网站的每一条内容里，你都能看到具体的温度、时间、路线与心率区间，而不是空泛的励志词句。</p>
+          <p>为了让「纯动力」具备可操作性，内容团队把日常拆成三个层级：第一层是身体层，指跑步、拉伸、早睡与规律饮食；第二层是注意力层，指在通勤、做饭、整理空间时保持专注；第三层是关系层，指与同好、家人、街区邻居产生的真实连接。三层叠加，形成品牌标志性的「能量三角」。这也是我们做企业内容时最常被合作方引用的一套模型，因为它把抽象的生活态度变成了可拍摄、可讲述、可复用的影像结构。</p>
+          <div class="analysis-quote">截至 <b>2026 年 11 月</b>，纯动力vlog一只miko 官方网站已归档 1260 余条原创正片，其中日常记录类占 42%，经验分享与教程干货类占 27%，城市探索与在地文化类占 19%，人物访谈与品牌故事类占 12%。<b>数据来自品牌内容中台年度盘点</b>，并每季度在官网更新。</div>
+        </article>
+
+        <article id="a2">
+          <h3><span class="idx">02</span>一只miko 的影像语言：低干扰、高清晰、可呼吸</h3>
+          <p>在视觉呈现上，纯动力vlog一只miko 坚持「低干扰」原则：尽量不使用高频转场、夸张字幕和情绪化配乐，把空间留给环境声与人物呼吸。摄影组常用 35mm 与 50mm 两支定焦镜头，白天以自然光为主，夜间只补一盏柔光灯，保证画面高清但不刺眼。剪辑节奏上，品牌内部有一个不成文的标准——<strong>每个镜头至少让观众呼吸两秒</strong>，这样日常的细节才能被看见，观众的注意力才不会被切碎。</p>
+          <p>声音设计同样重要。团队会单独收录街道环境声、锅铲碰撞声、鞋带收紧声、纸张翻动声，并在成片中以较低电平铺底。许多观众在评论区提到，看纯动力vlog一只miko 的内容更像是在「陪一个人过完一天」，而不是在消费一段表演。这种质感也延伸到了官方网站的设计中：暖橙与米白的配色、宽松的行距、克制的动效，都是为了让浏览本身成为一种可呼吸的体验。</p>
+          <p>需要强调的是，低干扰并不等于低标准。品牌对每一条正片都执行三级质检：素材阶段核对曝光与收音，剪辑阶段核对叙事节奏与信息密度，发布前核对版权、肖像授权与字幕准确性。正因如此，纯动力vlog一只miko 才能持续获得品牌合作方与平台方的信任，成为不少观众心中「值得信赖的日常影像来源」。</p>
+        </article>
+
+        <article id="a3">
+          <h3><span class="idx">03</span>社区与创作者：从观众到共创者的成长路径</h3>
+          <p>纯动力vlog一只miko 从不把自己定义为单向输出的频道，而是一个持续运营的社区。官方网站为创作者提供了清晰的成长路径：先是「观众」，通过观看、收藏、评论建立对内容调性的理解；再是「投稿者」，用统一的投稿入口提交选题与样片；随后是「签约共创者」，获得选题辅导、拍摄支持与分成机制；最终有机会成为「品牌联合出品人」，参与专题企划与线下活动。这条路径在行业内并不新鲜，但品牌把它做得足够透明——每一级的要求、周期与权益都在官网上公开可查。</p>
+          <p>社区活力的另一个来源是「同好小组」。目前官网开放了晨跑组、厨房组、城市漫游组、手作组与萌宠组五个方向，每个小组每周有一次线上选题会，每月有一次线下共创。小组不设门槛，但要求成员遵守三条社区公约：真实记录、尊重他人、拒绝摆拍式焦虑。品牌相信，<strong>包容与多元</strong>不是口号，而是由一条条具体规则支撑起来的日常。</p>
+          <p>我们也观察到，越来越多的企业希望通过纯动力vlog一只miko 的镜头讲述自己的品牌故事。对此官方设有专门的企业合作通道，从选题共创、拍摄执行到分发复盘提供完整服务，但坚持一条底线：不虚构使用场景，不夸大产品效果。这条底线让品牌在商业合作与内容品质之间保持了平衡，也让社区成员愿意持续留下来。</p>
+        </article>
+
+        <article id="a4">
+          <h3><span class="idx">04</span>垂直领域的长期主义：慢一点，但走得更远</h3>
+          <p>在短视频追求即时爆发的当下，纯动力vlog一只miko 选择了一条更慢的路：做垂直领域的长内容，做能被反复观看的精品内容。品牌把每年 12 月定为「年度回望月」，集中复盘当年的选题结构、观众反馈与创作者成长，并据此调整下一年的内容规划。这种节奏让团队避开了盲目追热点的陷阱，也让官方网站成为一处可以沉淀内容资产的地方，而不是一次性的流量入口。</p>
+          <p>长期主义还体现在对社会责任的理解上。品牌与多个城市跑团、社区厨房、旧物改造工作室保持合作，把部分内容的收益投入公益影像计划，为缺少记录资源的普通人提供拍摄支持。这些行动不会带来立刻的爆发数据，但它们构成了纯动力vlog一只miko 的口碑基础，也让「纯动力」三个字在观众心中有了更具体的重量。</p>
+          <p>如果你第一次来到官方网站，建议从「精选内容」开始，挑一条与你当下生活最接近的正片看完；然后再去「创作者」页面认识一位同好；最后在「投稿入口」留下你的选题。纯动力vlog一只miko 相信，真正的社区不是被拉进来的，而是被内容吸引、被规则保护、被时间养出来的。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== S3 主内容入口：焦点 + 视频流 ===== -->
+  <section class="section" id="featured" aria-labelledby="featuredTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="section-title-wrap">
+          <span class="kicker">精选内容</span>
+          <h2 id="featuredTitle">本期焦点与热门视频流</h2>
+          <p class="section-desc">纯动力vlog一只miko 官方精选，按真实播放与收藏数据排序，仅呈现高清正版内容。</p>
+        </div>
+        <a class="section-link" href="#topics">进入全部专题 →</a>
+      </div>
+
+      <div class="feature-grid">
+        <article class="feature-main">
+          <div class="media">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 506'%3E%3Cdefs%3E%3ClinearGradient id='morn' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23ffe2c4'/%3E%3Cstop offset='1' stop-color='%23ff9a68'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='900' height='506' fill='url(%23morn)'/%3E%3Ccircle cx='720' cy='110' r='58' fill='%23fff8ea'/%3E%3Crect x='0' y='330' width='900' height='176' fill='%23f3d9c4'/%3E%3Cg stroke='%23c9462a' stroke-width='4' opacity='.5'%3E%3Cpath d='M0 380 h900'/%3E%3Cpath d='M0 430 h900'/%3E%3C/g%3E%3Cg%3E%3Ccircle cx='300' cy='220' r='26' fill='%23241a17'/%3E%3Cpath d='M276 250 q24 -16 48 0 l10 86 -68 0 z' fill='%23e03d1f'/%3E%3Cpath d='M282 262 l-38 30 M318 262 l38 -34' stroke='%23241a17' stroke-width='12' stroke-linecap='round'/%3E%3Cpath d='M288 336 l-18 78 M312 336 l22 78' stroke='%23241a17' stroke-width='14' stroke-linecap='round'/%3E%3C/g%3E%3Cg fill='%23fff5ef' opacity='.9'%3E%3Ccircle cx='150' cy='80' r='5'/%3E%3Ccircle cx='220' cy='50' r='3'/%3E%3Ccircle cx='480' cy='90' r='4'/%3E%3C/g%3E%3Crect x='560' y='280' width='150' height='52' rx='8' fill='%23fff' opacity='.55'/%3E%3C/svg%3E" alt="纯动力vlog一只miko 焦点正片：晨光中沿河奔跑与早餐摊的热气">
+            <span class="tag-float">本期焦点 · 正片</span>
+          </div>
+          <div class="feature-body">
+            <h3>晨跑十二时辰 EP.03：从 5:30 的河堤到 7:00 的豆浆摊</h3>
+            <p>这一集里，一只miko 把镜头对准了城市最安静的时段：起跑前系鞋带的手、江面反光、早餐铺的第一锅豆浆，以及跑完后与摊主的一句寒暄。没有配乐高潮，只有呼吸与脚步的节奏，却完整呈现了「纯动力」的来源。</p>
+            <div class="meta-row">
+              <span class="chip">日常记录</span>
+              <span class="chip">城市探索</span>
+              <span class="author">一只miko</span>
+              <span>18:42</span>
+              <span>播放 32.7 万</span>
+              <span>收藏 1.8 万</span>
+            </div>
+            <button class="btn btn-dark" type="button" data-open="playModal">立即观看正片</button>
+          </div>
+        </article>
+
+        <div class="entry-list">
+          <article class="entry">
+            <div>
+              <h4>把出租屋厨房改成一人食工作站</h4>
+              <p>从动线设计到收纳分层，一只miko 用 6 件小工具解决狭小厨房的拍摄与烹饪冲突。</p>
+              <div class="entry-meta"><b>家居收纳</b><span>一只miko</span><span>12:26</span><span>播放 21.4 万</span></div>
+            </div>
+            <div class="entry-cover">
+              <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'%3E%3Crect width='400' height='300' fill='%23fff1e0'/%3E%3Crect x='40' y='150' width='320' height='26' rx='6' fill='%23c9743e'/%3E%3Crect x='60' y='110' width='54' height='40' rx='6' fill='%23e03d1f'/%3E%3Crect x='128' y='96' width='42' height='54' rx='6' fill='%23ffa63d'/%3E%3Ccircle cx='250' cy='126' r='26' fill='%23ffd9b3'/%3E%3Crect x='228' y='150' width='44' height='26' rx='5' fill='%23a8632f'/%3E%3Crect x='300' y='118' width='42' height='32' rx='5' fill='%23e07b1f'/%3E%3C/svg%3E" alt="出租屋厨房收纳改造后的台面与调味罐摆放">
+            </div>
+          </article>
+
+          <article class="entry">
+            <div>
+              <h4>一条巷子的三种走法：老街漫游路线复盘</h4>
+              <p>用同一条 800 米老街，分别按「观察」「听觉」「味觉」三种路线走一遍，剪出三段不同的城市影像。</p>
+              <div class="entry-meta"><b>在地文化</b><span>阿棠在城市</span><span>15:08</span><span>播放 17.9 万</span></div>
+            </div>
+            <div class="entry-cover">
+              <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'%3E%3Crect width='400' height='300' fill='%23dfe9f2'/%3E%3Crect x='0' y='180' width='400' height='120' fill='%239fb6c9'/%3E%3Crect x='30' y='70' width='90' height='130' fill='%23fff'/%3E%3Crect x='135' y='40' width='110' height='160' fill='%23f2f6f9'/%3E%3Crect x='260' y='86' width='106' height='114' fill='%23fff'/%3E%3Cg fill='%234a6b84'%3E%3Crect x='44' y='90' width='24' height='24'/%3E%3Crect x='80' y='90' width='24' height='24'/%3E%3Crect x='150' y='62' width='26' height='26'/%3E%3Crect x='192' y='62' width='26' height='26'/%3E%3Crect x='276' y='108' width='26' height='26'/%3E%3Crect x='318' y='108' width='26' height='26'/%3E%3C/g%3E%3Cpath d='M0 240 h400' stroke='%236b8ba3' stroke-width='4'/%3E%3C/svg%3E" alt="城市老街两侧白色建筑与蓝色窗户的街景速写">
+            </div>
+          </article>
+
+          <article class="entry">
+            <div>
+              <h4>拍一条 vlog 需要几次补拍？幕后流程全记录</h4>
+              <p>从分镜到补拍，从场记到素材命名，一只miko 展示一条 12 分钟正片的完整制作流程与踩坑清单。</p>
+              <div class="entry-meta"><b>创作幕后</b><span>一只miko</span><span>09:54</span><span>播放 15.2 万</span></div>
+            </div>
+            <div class="entry-cover">
+              <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'%3E%3Crect width='400' height='300' fill='%23312c3a'/%3E%3Crect x='70' y='70' width='150' height='110' rx='10' fill='%235b5470'/%3E%3Ccircle cx='145' cy='125' r='34' fill='%23ffb547'/%3E%3Cpath d='M145 105 v40 M125 125 h40' stroke='%23312c3a' stroke-width='7'/%3E%3Crect x='250' y='60' width='90' height='22' rx='6' fill='%23ff8a5c'/%3E%3Crect x='250' y='94' width='70' height='16' rx='6' fill='%23a99ec4'/%3E%3Crect x='250' y='120' width='82' height='16' rx='6' fill='%23a99ec4'/%3E%3Crect x='70' y='200' width='270' height='18' rx='6' fill='%23443d52'/%3E%3Crect x='70' y='228' width='200' height='18' rx='6' fill='%23443d52'/%3E%3C/svg%3E" alt="vlog创作幕后：分镜板与时间线上的素材片段示意">
+            </div>
+          </article>
+
+          <article class="entry">
+            <div>
+              <h4>和三位同好聊「坚持」：跑步、手作与早餐</h4>
+              <p>一组轻访谈，三个人用各自的方式解释什么叫纯动力：有人靠跑量，有人靠耐心，有人靠一顿认真做的早餐。</p>
+              <div class="entry-meta"><b>人物访谈</b><span>小满的手作</span><span>11:37</span><span>播放 12.6 万</span></div>
+            </div>
+            <div class="entry-cover">
+              <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'%3E%3Crect width='400' height='300' fill='%23f6e7d6'/%3E%3Ccircle cx='110' cy='110' r='42' fill='%23e03d1f'/%3E%3Ccircle cx='210' cy='100' r='36' fill='%23ffa63d'/%3E%3Ccircle cx='296' cy='118' r='40' fill='%2331a97c'/%3E%3Crect x='0' y='210' width='400' height='90' fill='%23e6c9a8'/%3E%3Cg fill='%23fff' opacity='.85'%3E%3Ccircle cx='110' cy='110' r='12'/%3E%3Ccircle cx='210' cy='100' r='10'/%3E%3Ccircle cx='296' cy='118' r='11'/%3E%3C/g%3E%3C/svg%3E" alt="三位同好圆桌访谈的插画封面：三个彩色圆形头像">
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== M14 数据榜单 ===== -->
+  <section class="section" aria-labelledby="chartTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="section-title-wrap">
+          <span class="kicker">数据榜单</span>
+          <h2 id="chartTitle">纯动力vlog一只miko 社区榜单</h2>
+          <p class="section-desc">榜单依据近 30 天完播率、收藏率与评论质量综合计算，每两周在官方网站更新一次。</p>
+        </div>
+        <span class="section-link" aria-hidden="true">统计截止 2026-11-27</span>
+      </div>
+      <div class="chart-grid">
+        <div class="chart-col">
+          <h3><span class="badge">热</span>热度榜</h3>
+          <div class="chart-list">
+            <div class="chart-item"><span class="rank">1</span><span class="t">晨跑十二时辰 EP.03</span><span class="v">32.7w</span></div>
+            <div class="chart-item"><span class="rank">2</span><span class="t">一人食厨房工作站改造</span><span class="v">21.4w</span></div>
+            <div class="chart-item"><span class="rank">3</span><span class="t">老街的三种走法</span><span class="v">17.9w</span></div>
+            <div class="chart-item"><span class="rank">4</span><span class="t">vlog补拍与流程复盘</span><span class="v">15.2w</span></div>
+            <div class="chart-item"><span class="rank">5</span><span class="t">三位同好聊坚持</span><span class="v">12.6w</span></div>
+            <div class="chart-item"><span class="rank">6</span><span class="t">旧衬衫改造成收纳袋</span><span class="v">9.8w</span></div>
+          </div>
+        </div>
+        <div class="chart-col">
+          <h3><span class="badge">新</span>新人榜</h3>
+          <div class="chart-list">
+            <div class="chart-item"><span class="rank">1</span><span class="t">南岸散步指南</span><span class="v">+412%</span></div>
+            <div class="chart-item"><span class="rank">2</span><span class="t">一周便当备菜法</span><span class="v">+368%</span></div>
+            <div class="chart-item"><span class="rank">3</span><span class="t">旧相机拍日常</span><span class="v">+295%</span></div>
+            <div class="chart-item"><span class="rank">4</span><span class="t">阳台种菜 90 天</span><span class="v">+241%</span></div>
+            <div class="chart-item"><span class="rank">5</span><span class="t">夜骑环城一段路</span><span class="v">+207%</span></div>
+          </div>
+        </div>
+        <div class="chart-col">
+          <h3><span class="badge">口</span>口碑榜</h3>
+          <div class="chart-list">
+            <div class="chart-item"><span class="rank">1</span><span class="t">认真做早餐的 30 天</span><span class="v">9.6 分</span></div>
+            <div class="chart-item"><span class="rank">2</span><span class="t">咖啡角与晨间阅读</span><span class="v">9.5 分</span></div>
+            <div class="chart-item"><span class="rank">3</span><span class="t">手作木勺从零开始</span><span class="v">9.4 分</span></div>
+            <div class="chart-item"><span class="rank">4</span><span class="t">与母亲一起整理的衣柜</span><span class="v">9.3 分</span></div>
+            <div class="chart-item"><span class="rank">5</span><span class="t">夜跑后的拉伸十分钟</span><span class="v">9.2 分</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== M4 专题/企划 ===== -->
+  <section class="section" id="topics" aria-labelledby="topicTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="section-title-wrap">
+          <span class="kicker">专题企划</span>
+          <h2 id="topicTitle">正在更新的品牌专题与共创企划</h2>
+          <p class="section-desc">每个专题由官方企划组与社区创作者共同完成，更新状态实时同步，欢迎报名参与下一期。</p>
+        </div>
+        <button class="section-link" type="button" data-open="submitModal">报名参与 →</button>
+      </div>
+
+      <div class="topic-grid">
+        <article class="topic-card wide">
+          <div class="topic-media">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 500'%3E%3Cdefs%3E%3ClinearGradient id='night' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%232a2740'/%3E%3Cstop offset='1' stop-color='%23524a72'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='500' fill='url(%23night)'/%3E%3Ccircle cx='640' cy='110' r='46' fill='%23ffe9b8' opacity='.9'/%3E%3Cg fill='%23fff5ef' opacity='.8'%3E%3Ccircle cx='120' cy='90' r='3'/%3E%3Ccircle cx='220' cy='140' r='2'/%3E%3Ccircle cx='330' cy='70' r='3'/%3E%3Ccircle cx='470' cy='120' r='2'/%3E%3Ccircle cx='690' cy='220' r='2'/%3E%3C/g%3E%3Cpath d='M0 360 Q200 300 420 350 T800 330 L800 500 L0 500 Z' fill='%231d1b2c'/%3E%3Cpath d='M340 500 L400 350 L440 350 L520 500 Z' fill='%233b3750'/%3E%3Cg%3E%3Ccircle cx='420' cy='290' r='14' fill='%23ffb547'/%3E%3Cpath d='M406 316 q14 -12 28 0 l8 40 -44 0 z' fill='%23ff8a5c'/%3E%3Cpath d='M410 326 l-22 20 M438 326 l24 -18' stroke='%23ffb547' stroke-width='6' stroke-linecap='round'/%3E%3C/g%3E%3C/svg%3E" alt="夜间城市漫游专题封面：夜色下的街道与亮灯的路人">
+            <span class="topic-status live">更新中 · 第 3 期</span>
+          </div>
+          <div class="topic-body">
+            <h3>夜行城市：十点之后的纯动力</h3>
+            <p class="desc">当白天的节奏慢下来，夜晚的城市反而露出另一面。这个专题记录夜跑、夜宵摊、末班公交与加班后的散步，探讨「纯动力」在夜间如何被重新定义。</p>
+            <div class="topic-items">
+              <a href="#featured">EP.01 末班公交上的十分钟独白</a>
+              <a href="#featured">EP.02 夜宵摊主的凌晨三点半</a>
+              <a href="#featured">EP.03 夜跑环城一段路的呼吸节奏</a>
+            </div>
+            <div class="topic-foot"><span>已有 <b>126</b> 位创作者投稿</span><span>下次更新 12/04</span></div>
+          </div>
+        </article>
+
+        <article class="topic-card">
+          <div class="topic-media">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 500 320'%3E%3Crect width='500' height='320' fill='%23fff4e2'/%3E%3Ccircle cx='90' cy='80' r='46' fill='%23ffd9a0'/%3E%3Crect x='50' y='160' width='180' height='110' rx='10' fill='%23e07b1f'/%3E%3Crect x='70' y='180' width='60' height='44' rx='6' fill='%23fff'/%3E%3Crect x='146' y='180' width='60' height='44' rx='6' fill='%23fff'/%3E%3Crect x='260' y='120' width='190' height='150' rx='12' fill='%23ffa63d'/%3E%3Cg fill='%23fff5ef'%3E%3Crect x='282' y='146' width='60' height='60' rx='8'/%3E%3Crect x='360' y='146' width='60' height='60' rx='8'/%3E%3C/g%3E%3C/svg%3E" alt="早餐与厨房专题封面：清晨阳光下的厨房台面与餐盘">
+            <span class="topic-status">预热报名</span>
+          </div>
+          <div class="topic-body">
+            <h3>一周早餐计划：把早晨还给自己</h3>
+            <p class="desc">七天花样不重样的早餐记录，重点不在摆盘，而在于如何用 20 分钟做完并拍完一顿真实早餐。</p>
+            <div class="topic-items">
+              <a href="#featured">备菜清单与时间表</a>
+              <a href="#featured">三套不出错的早餐组合</a>
+              <a href="#featured">拍摄与出镜的分工建议</a>
+            </div>
+            <div class="topic-foot"><span>报名 31 人</span><span>开更 12/10</span></div>
+          </div>
+        </article>
+
+        <article class="topic-card">
+          <div class="topic-media">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 500 320'%3E%3Crect width='500' height='320' fill='%23e6f3ea'/%3E%3Cpath d='M0 230 Q150 180 300 220 T500 200 L500 320 L0 320 Z' fill='%2331a97c' opacity='.75'/%3E%3Ccircle cx='380' cy='90' r='52' fill='%23ffe9a8'/%3E%3Cg stroke='%231c7a56' stroke-width='7' stroke-linecap='round'%3E%3Cpath d='M120 250 v-80'/%3E%3Cpath d='M120 196 l-30 -26 M120 214 l34 -28'/%3E%3Cpath d='M210 262 v-96'/%3E%3Cpath d='M210 200 l-26 -22 M210 222 l28 -24'/%3E%3C/g%3E%3C/svg%3E" alt="户外与自然专题封面：绿色山丘上的两株植物与远处太阳">
+            <span class="topic-status">已完结</span>
+          </div>
+          <div class="topic-body">
+            <h3>轻户外：周末两小时绿色补给</h3>
+            <p class="desc">不必远行，也能在城市边缘找到自然。专题记录四条适合半日往返的轻户外路线与沿途拍摄点位。</p>
+            <div class="topic-items">
+              <a href="#featured">四条半日轻户外路线</a>
+              <a href="#featured">轻装背包的极简清单</a>
+              <a href="#featured">手机拍出层次感的三种角度</a>
+            </div>
+            <div class="topic-foot"><span>完整 4 期</span><span>可回看</span></div>
+          </div>
+        </article>
+
+        <article class="topic-card">
+          <div class="topic-media">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 500 320'%3E%3Crect width='500' height='320' fill='%23f3eee6'/%3E%3Crect x='60' y='70' width='150' height='190' rx='10' fill='%23d8c3a5'/%3E%3Crect x='230' y='100' width='120' height='150' rx='10' fill='%23c2a37c'/%3E%3Crect x='370' y='60' width='80' height='200' rx='10' fill='%23e0cdb3'/%3E%3Cg fill='%238a6a45'%3E%3Ccircle cx='135' cy='140' r='18'/%3E%3Cpath d='M110 200 h50 v40 h-50z'/%3E%3Ccircle cx='290' cy='160' r='14'/%3E%3Cpath d='M270 210 h40 v30 h-40z'/%3E%3Ccircle cx='410' cy='130' r='12'/%3E%3Cpath d='M396 180 h28 v50 h-28z'/%3E%3C/g%3E%3C/svg%3E" alt="手作与旧物专题封面：木质工作台上的工具与材料">
+            <span class="topic-status live">更新中 · 第 2 期</span>
+          </div>
+          <div class="topic-body">
+            <h3>旧物新生：手作的耐心练习</h3>
+            <p class="desc">从旧衬衫到木勺，这个专题关注修复与再创造。每一期都由一位手作创作者带做，过程完整不加速。</p>
+            <div class="topic-items">
+              <a href="#featured">旧衬衫改造成收纳袋</a>
+              <a href="#featured">一把木勺的十二道工序</a>
+              <a href="#featured">修好一把旧椅子的成本账</a>
+            </div>
+            <div class="topic-foot"><span>已有 87 位创作者投稿</span><span>下次更新 12/06</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== M5 创作者矩阵（双列简介） ===== -->
+  <section class="section" id="creators" aria-labelledby="creatorTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="section-title-wrap">
+          <span class="kicker">创作者矩阵</span>
+          <h2 id="creatorTitle">纯动力vlog一只miko 的共创者</h2>
+          <p class="section-desc">他们来自不同城市与行业，以真实记录持续为社区供能。以下简介均由创作者本人确认后在官网发布。</p>
+        </div>
+        <a class="section-link" href="#news">查看签约计划 →</a>
+      </div>
+
+      <div class="author-grid">
+        <article class="author-card">
+          <div class="avatar a1" aria-hidden="true">miko</div>
+          <div>
+            <div class="author-name">一只miko <span class="v">官方主创</span></div>
+            <div class="author-field">日常记录 · 城市探索</div>
+            <p class="author-bio">品牌发起人，擅长用低干扰镜头记录晨跑与日常。习惯五点起床，坚持一周至少三条正片，镜头里常有同伴家的猫出没。相信纯动力来自可重复的小事，而不是一次性的爆发。</p>
+            <div class="author-stats"><span>作品 <b>326</b></span><span>关注 <b>18.2万</b></span><span>收藏 <b>9.4万</b></span></div>
+            <button class="author-more" type="button" data-author="一只miko|品牌发起人，坚持低干扰的记录方式，代表专题《晨跑十二时辰》。">查看作者简介</button>
+          </div>
+        </article>
+
+        <article class="author-card">
+          <div class="avatar a2" aria-hidden="true">棠</div>
+          <div>
+            <div class="author-name">阿棠在城市 <span class="v">在地文化</span></div>
+            <div class="author-field">城市探索 · 人物访谈</div>
+            <p class="author-bio">在南方老城区长大的记录者，专注街巷与手艺人的口述影像。习惯先聊天再开机，拍过 40 多位街坊。她的片子节奏偏慢，但总能留下让人想再走一遍的路线。</p>
+            <div class="author-stats"><span>作品 <b>148</b></span><span>关注 <b>7.6万</b></span><span>收藏 <b>3.1万</b></span></div>
+            <button class="author-more" type="button" data-author="阿棠在城市|专注街巷与手艺人的口述影像，代表专题《老街的三种走法》。">查看作者简介</button>
+          </div>
+        </article>
+
+        <article class="author-card">
+          <div class="avatar a4" aria-hidden="true">满</div>
+          <div>
+            <div class="author-name">小满的手作 <span class="v">签约共创</span></div>
+            <div class="author-field">手作 · 家居收纳</div>
+            <p class="author-bio">木工与布艺双修的手作人，在城郊有一间二十平米的工作室。视频里很少出现成品特写，更多是打磨、缝线与修复的过程。她认为耐心是可以被镜头传递的一种材料。</p>
+            <div class="author-stats"><span>作品 <b>96</b></span><span>关注 <b>5.3万</b></span><span>收藏 <b>2.7万</b></span></div>
+            <button class="author-more" type="button" data-author="小满的手作|木工与布艺手作人，代表专题《旧物新生》，强调过程的完整记录。">查看作者简介</button>
+          </div>
+        </article>
+
+        <article class="author-card">
+          <div class="avatar a3" aria-hidden="true">陈</div>
+          <div>
+            <div class="author-name">陈记早餐铺 <span class="v">社区伙伴</span></div>
+            <div class="author-field">美食烹饪 · 真实故事</div>
+            <p class="author-bio">经营了十年的早餐铺主理人，每天凌晨两点半开工。加入社区后开始记录自己的备料流程，没想到成了许多人的晨间陪伴。他说镜头让他第一次认真看自己做了十年的事。</p>
+            <div class="author-stats"><span>作品 <b>63</b></span><span>关注 <b>4.1万</b></span><span>收藏 <b>1.9万</b></span></div>
+            <button class="author-more" type="button" data-author="陈记早餐铺|十年早餐铺主理人，用镜头记录凌晨备料与第一批客人的故事。">查看作者简介</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== M6 故事随笔（深色带） ===== -->
+  <section class="story-band" aria-labelledby="storyTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="section-title-wrap">
+          <span class="kicker">品牌故事</span>
+          <h2 id="storyTitle">镜头之外，纯动力还在继续</h2>
+          <p class="section-desc">三则来自创作者与观众的短文，记录纯动力vlog一只miko 如何进入真实生活。</p>
+        </div>
+      </div>
+      <div class="story-grid">
+        <div class="story-lead">
+          <h3>「我以前觉得坚持是件很大的事」</h3>
+          <p>一位来自北方的观众在投稿里写道：看完《晨跑十二时辰》后，她试着连续早起七天，不为跑多远，只为在出门前认真吃一顿早餐。第七天她把照片发到社区，收到了 300 多条回复。她说，原来纯动力不是逼自己变强，而是允许自己从很小的地方开始。</p>
+          <p>这条留言后来被做成了品牌年度短片的一帧字幕。我们始终认为，一个视频品牌真正的价值，不在于播放曲线有多陡，而在于它能否在某个具体的清晨，让一个人愿意起身。</p>
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 450'%3E%3Crect width='900' height='450' fill='%23402c25'/%3E%3Ccircle cx='760' cy='90' r='60' fill='%23ffb547' opacity='.9'/%3E%3Crect x='0' y='300' width='900' height='150' fill='%232a1c18'/%3E%3Cg stroke='%23ff8a5c' stroke-width='4' opacity='.7'%3E%3Cpath d='M90 300 v-120 h120 v120'/%3E%3Cpath d='M240 300 v-90 h90 v90'/%3E%3C/g%3E%3Cg fill='%23ffd9a0'%3E%3Crect x='116' y='206' width='26' height='26'/%3E%3Crect x='160' y='206' width='26' height='26'/%3E%3Crect x='262' y='236' width='22' height='22'/%3E%3C/g%3E%3Cpath d='M420 300 q40 -60 80 0' stroke='%23ff8a5c' stroke-width='5' fill='none'/%3E%3Ccircle cx='460' cy='250' r='12' fill='%23fff5ef'/%3E%3C/svg%3E" alt="品牌故事配图：清晨窗边亮灯的房屋与初升的太阳">
+        </div>
+        <div class="story-side">
+          <div class="story-mini">
+            <h4>一位剪辑师的笔记：把两秒留给呼吸</h4>
+            <p>刚加入时我总想加快节奏，后来被要求每个镜头至少留两秒。起初不习惯，成片出来才明白，那两秒是留给观众自己的。</p>
+            <span>来自影像组内部分享 · 2026.09</span>
+          </div>
+          <div class="story-mini">
+            <h4>社区公约背后的三次讨论</h4>
+            <p>「真实记录、尊重他人、拒绝摆拍式焦虑」这三条改了三次。最后一条争论最久，因为它最难定义，也最重要。</p>
+            <span>来自社区运营组 · 2026.10</span>
+          </div>
+          <div class="story-mini">
+            <h4>旧椅子修好之后，他拍了一整集</h4>
+            <p>小满把一把捡来的旧椅子修了六天，成片只有十一分钟。评论区里有人说，看完去修了家里那把一直想扔的凳子。</p>
+            <span>来自《旧物新生》专题 · 2026.11</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== M7 图文索引 ===== -->
+  <section class="section" aria-labelledby="indexTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="section-title-wrap">
+          <span class="kicker">内容索引</span>
+          <h2 id="indexTitle">按主题浏览纯动力vlog一只miko</h2>
+          <p class="section-desc">从四个常看方向进入，快速找到与你当下生活最接近的那一条。</p>
+        </div>
+        <a class="section-link" href="#featured">回到精选 →</a>
+      </div>
+      <div class="index-grid">
+        <a class="index-item" href="#featured">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'%3E%3Crect width='400' height='300' fill='%23ffeede'/%3E%3Ccircle cx='300' cy='80' r='44' fill='%23ffa63d'/%3E%3Cpath d='M0 220 Q100 170 200 210 T400 190 L400 300 L0 300 Z' fill='%23e07b1f' opacity='.7'/%3E%3Cg stroke='%23c9462a' stroke-width='6' stroke-linecap='round'%3E%3Cpath d='M120 230 v-70'/%3E%3Cpath d='M120 186 l-24 -20 M120 200 l26 -22'/%3E%3C/g%3E%3C/svg%3E" alt="晨间记录主题索引：阳光下的道路与植物">
+          <div>
+            <h3>晨间记录：从起床到出门的九十分钟</h3>
+            <p>起床、拉伸、早餐、通勤，四个真实片段组成的晨间影像合集，适合边做早饭边看。</p>
+            <span class="index-tag">日常记录 · 12 期</span>
+          </div>
+        </a>
+
+        <a class="index-item" href="#topics">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'%3E%3Crect width='400' height='300' fill='%23e8eef4'/%3E%3Crect x='40' y='80' width='320' height='180' rx='10' fill='%23fff'/%3E%3Crect x='60' y='100' width='120' height='80' rx='6' fill='%239bb6cc'/%3E%3Crect x='196' y='100' width='140' height='14' rx='6' fill='%23c3d5e3'/%3E%3Crect x='196' y='126' width='110' height='14' rx='6' fill='%23c3d5e3'/%3E%3Crect x='196' y='152' width='130' height='14' rx='6' fill='%23c3d5e3'/%3E%3Crect x='60' y='200' width='276' height='12' rx='6' fill='%23dbe6ee'/%3E%3Crect x='60' y='224' width='200' height='12' rx='6' fill='%23dbe6ee'/%3E%3C/svg%3E" alt="经验分享主题索引：桌面上的笔记与资料版式">
+          <div>
+            <h3>经验分享：把方法讲清楚，不藏私</h3>
+            <p>备菜、收纳、时间管理、拍摄流程，创作者把踩过的坑整理成可复用的清单。</p>
+            <span class="index-tag">教程干货 · 26 期</span>
+          </div>
+        </a>
+
+        <a class="index-item" href="#creators">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'%3E%3Crect width='400' height='300' fill='%23f2e9f7'/%3E%3Ccircle cx='130' cy='110' r='50' fill='%236b5f9e'/%3E%3Ccircle cx='270' cy='130' r='38' fill='%23a58ecf'/%3E%3Crect x='0' y='220' width='400' height='80' fill='%23ded0ea'/%3E%3Cg fill='%23fff' opacity='.8'%3E%3Ccircle cx='130' cy='110' r='14'/%3E%3Ccircle cx='270' cy='130' r='11'/%3E%3C/g%3E%3C/svg%3E" alt="创作者访谈主题索引：两个紫色圆形头像的插画">
+          <div>
+            <h3>创作者访谈：他们为什么还在拍</h3>
+            <p>四位共创者的自述，聊坚持、聊设备、聊那些被删掉却没有遗憾的片段。</p>
+            <span class="index-tag">人物访谈 · 8 期</span>
+          </div>
+        </a>
+
+        <a class="index-item" href="#voices">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'%3E%3Crect width='400' height='300' fill='%23fdf3e4'/%3E%3Crect x='48' y='60' width='140' height='90' rx='14' fill='%23ff8a5c'/%3E%3Crect x='212' y='90' width='140' height='90' rx='14' fill='%23ffb547'/%3E%3Crect x='48' y='180' width='140' height='70' rx='14' fill='%23ffe0b8'/%3E%3Crect x='212' y='200' width='140' height='50' rx='14' fill='%23ffd0b0'/%3E%3Cg fill='%23fff'%3E%3Crect x='70' y='90' width='60' height='10' rx='5'/%3E%3Crect x='70' y='112' width='90' height='10' rx='5'/%3E%3Crect x='234' y='120' width='70' height='10' rx='5'/%3E%3C/g%3E%3C/svg%3E" alt="社区口碑主题索引：多种彩色便签排布的插画">
+          <div>
+            <h3>社区口碑：观众留下的真实回声</h3>
+            <p>从「第一次坚持跑步」到「重新整理衣柜」，这些评价构成了内容之外的另一层现场。</p>
+            <span class="index-tag">社区口碑 · 持续更新</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== S6 用户评价（评分摘要 + 短评列表） ===== -->
+  <section class="section" id="voices" aria-labelledby="voicesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="section-title-wrap">
+          <span class="kicker">用户口碑</span>
+          <h2 id="voicesTitle">他们如何看待纯动力vlog一只miko</h2>
+          <p class="section-desc">以下评价来自官方网站注册用户，经社区运营组核实后展示，保留原始语气与长度差异。</p>
+        </div>
+      </div>
+
+      <div class="comment-panel">
+        <div class="comment-summary">
+          <div class="score-big">4.9<span>/ 5</span></div>
+          <div class="score-desc">
+            <div class="stars" aria-label="五星好评">★★★★★</div>
+            <p>基于 <b>3,842</b> 条真实评价 · 好评率 96.4% · 近 30 天新增 217 条</p>
+          </div>
+        </div>
+
+        <div class="comment-list" id="commentList">
+          <div class="comment-item">
+            <div class="c-avatar a1" aria-hidden="true">林</div>
+            <div>
+              <div class="c-head"><span class="c-name">林间散步</span><span class="c-time">2 小时前</span></div>
+              <p class="c-text">基本每期都看。最喜欢的是<b>不催人</b>，看完不会觉得自己落后，反而想去把今天该做的事做完。晨跑那一集我反复看了三遍，江面反光的镜头特别舒服。</p>
+              <div class="c-tools"><button type="button" data-like>♡ 有用 <span class="n">36</span></button><button type="button" data-reply>回复</button></div>
+            </div>
+          </div>
+
+          <div class="comment-item">
+            <div class="c-avatar a2" aria-hidden="true">周</div>
+            <div>
+              <div class="c-head"><span class="c-name">周末煮饭人</span><span class="c-time">5 小时前</span></div>
+              <p class="c-text">厨房改造那期特别实用，照着做了收纳分层，台面终于能放下砧板了。唯一的问题是拍摄占地方，希望下次能出一条小户型的拍摄机位建议。</p>
+              <div class="c-tools"><button type="button" data-like>♡ 有用 <span class="n">28</span></button><button type="button" data-reply>回复</button></div>
+            </div>
+          </div>
+
+          <div class="comment-item">
+            <div class="c-avatar a3" aria-hidden="true">沉</div>
+            <div>
+              <div class="c-head"><span class="c-name">沉默的剪辑台</span><span class="c-time">昨天</span></div>
+              <p class="c-text">作为同行，很佩服这个品牌的质检。声音层级做得干净，字幕没有错别字，这种细节在同类内容里很难得。缺点是更新频率确实慢，但慢有慢的道理。</p>
+              <div class="c-tools"><button type="button" data-like>♡ 有用 <span class="n">51</span></button><button type="button" data-reply>回复</button></div>
+            </div>
+          </div>
+
+          <div class="comment-item">
+            <div class="c-avatar a4" aria-hidden="true">南</div>
+            <div>
+              <div class="c-head"><span class="c-name">南岸的猫</span><span class="c-time">昨天</span></div>
+              <p class="c-text">投稿过一次，审核反馈写了两百多字，指出我第三个镜头信息量不足。虽然没入选，但那次反馈真的有用，我重剪后播放翻了三倍。</p>
+              <div class="c-tools"><button type="button" data-like>♡ 有用 <span class="n">42</span></button><button type="button" data-reply>回复</button></div>
+            </div>
+          </div>
+
+          <div class="comment-item">
+            <div class="c-avatar a1" aria-hidden="true">许</div>
+            <div>
+              <div class="c-head"><span class="c-name">许小满</span><span class="c-time">2 天前</span></div>
+              <p class="c-text">旧物新生专题太治愈了！木勺那期看到最后一次打磨的时候有点想哭。建议多出一点手作的完整流程，别剪太快。</p>
+              <div class="c-tools"><button type="button" data-like>♡ 有用 <span class="n">19</span></button><button type="button" data-reply>回复</button></div>
+            </div>
+          </div>
+
+          <div class="comment-item">
+            <div class="c-avatar a2" aria-hidden="true">大</div>
+            <div>
+              <div class="c-head"><span class="c-name">大川在路上</span><span class="c-time">3 天前</span></div>
+              <p class="c-text">轻户外那期推荐的路线我走了两条，第三条因为下雨水位高没去成。希望官网能在路线页加上季节建议，这点小细节如果能补上就完美了。</p>
+              <div class="c-tools"><button type="button" data-like>♡ 有用 <span class="n">22</span></button><button type="button" data-reply>回复</button></div>
+            </div>
+          </div>
+
+          <div class="comment-item">
+            <div class="c-avatar a4" aria-hidden="true">阿</div>
+            <div>
+              <div class="c-head"><span class="c-name">阿姨的早餐桌</span><span class="c-time">4 天前</span></div>
+              <p class="c-text">从陈记早餐铺那期过来的。看了他凌晨两点半准备的片段，第二天我就去楼下早餐店跟老板聊了几句。生活里这种连接太少了，谢谢这个平台。</p>
+              <div class="c-tools"><button type="button" data-like>♡ 有用 <span class="n">63</span></button><button type="button" data-reply>回复</button></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== M10 企业动态 & M11 合作品牌 ===== -->
+  <section class="section" id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="section-title-wrap">
+          <span class="kicker">企业动态与伙伴</span>
+          <h2 id="newsTitle">纯动力vlog一只miko 官方发布</h2>
+          <p class="section-desc">品牌资讯、内容更新与合作伙伴信息，均以官方网站发布为准。</p>
+        </div>
+      </div>
+      <div class="two-col">
+        <div class="panel">
+          <h3 class="panel-title">企业动态 / 更新日志</h3>
+          <div class="news-list">
+            <div class="news-item">
+              <div class="news-date">2026.11.27</div>
+              <div><h4>《晨跑十二时辰》EP.03 正式上线官网</h4><p>同步开放第 3 集的花絮与拍摄笔记，会员可下载高清素材包。</p></div>
+            </div>
+            <div class="news-item">
+              <div class="news-date">2026.11.21</div>
+              <div><h4>冬季创作者激励名单公布，共 26 位入选</h4><p>入选者将获得选题辅导、拍摄支持与官网首页推荐位，名单已公示。</p></div>
+            </div>
+            <div class="news-item">
+              <div class="news-date">2026.11.15</div>
+              <div><h4>与三家城市生活机构达成内容合作</h4><p>合作覆盖社区厨房、独立书店与城市跑团，将共同发起线下共创活动。</p></div>
+            </div>
+            <div class="news-item">
+              <div class="news-date">2026.11.06</div>
+              <div><h4>官网创作者主页改版，新增作品成长曲线</h4><p>创作者可查看近 90 天作品的完播率变化与观众来源方向。</p></div>
+            </div>
+            <div class="news-item">
+              <div class="news-date">2026.10.28</div>
+              <div><h4>秋季公益影像计划结项，交付 12 支短片</h4><p>为社区手艺人、旧物修复者提供免费拍摄支持，成片已在官网展映。</p></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel">
+          <h3 class="panel-title">合作品牌 / 伙伴</h3>
+          <div class="partner-grid">
+            <div class="partner-item"><span class="dot"></span>城市跑团联盟</div>
+            <div class="partner-item"><span class="dot"></span>青禾社区厨房</div>
+            <div class="partner-item"><span class="dot"></span>南岸独立书店</div>
+            <div class="partner-item"><span class="dot"></span>旧物修复工坊</div>
+            <div class="partner-item"><span class="dot"></span>本地影像器材店</div>
+            <div class="partner-item"><span class="dot"></span>轻户外装备社</div>
+          </div>
+          <p style="font-size:12.5px;color:#a08d86;margin-top:16px;line-height:1.7">合作原则：不虚构使用场景，不夸大产品效果，所有商业内容均标注「合作」标识。企业合作请通过投稿入口选择「品牌合作」类型。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== M12 FAQ ===== -->
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="section-title-wrap">
+          <span class="kicker">常见问答</span>
+          <h2 id="faqTitle">关于纯动力vlog一只miko 的疑问</h2>
+          <p class="section-desc">如果你还有别的想知道，可通过页面底部的联系入口留言。</p>
+        </div>
+      </div>
+      <div class="faq-list">
+        <details open>
+          <summary>纯动力vlog一只miko 是个人频道还是企业品牌？</summary>
+          <p>它是持续运营的视频品牌，由一只miko 发起，并设有内容、社区与商业合作团队。官方网站属于品牌官方渠道，发布原创正片、专题企划与创作者信息。</p>
+        </details>
+        <details>
+          <summary>投稿有什么要求？需要专业设备吗？</summary>
+          <p>不需要专业设备，手机即可。核心要求是真实记录、画面稳定、声音清晰。我们更看重选题与真实感，而非器材规格。投稿时请填写选题说明与样片，审核周期通常为 7 个工作日。</p>
+        </details>
+        <details>
+          <summary>合作内容会标注吗？</summary>
+          <p>会。所有商业合作内容都会在标题或片头标注「合作」标识，并遵守不虚构使用场景、不夸大产品效果的原则。品牌合作可通过投稿入口选择对应类型。</p>
+        </details>
+        <details>
+          <summary>视频可以下载或二次创作吗？</summary>
+          <p>官网提供部分素材包下载，供个人学习与标注来源的二次创作使用。商业用途需提前联系品牌方获得授权，具体规范见官网发布页说明。</p>
+        </details>
+        <details>
+          <summary>如何参与线下共创活动？</summary>
+          <p>线上加入同好小组后即可看到活动报名入口。线下活动按城市与主题分批开放，名额有限，优先面向持续投稿的社区成员。</p>
+        </details>
+        <details>
+          <summary>内容更新频率是怎样的？</summary>
+          <p>主正片每周四 20:00 更新，专题企划按季度推进，社区创作者内容每日更新。企业动态栏目会在重要节点同步发布。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== S7 联系 / 投稿 CTA ===== -->
+  <section class="wrap" aria-labelledby="ctaTitle">
+    <div class="cta-band">
+      <div class="cta-inner">
+        <div>
+          <h2 id="ctaTitle">把你的一天，交给纯动力镜头</h2>
+          <p>无论是晨跑、一顿早餐、一次旧物修复，还是你所在城市的一条老街，都可以成为下一期专题的一部分。投稿入口长期开放，原创与正版内容优先。</p>
+        </div>
+        <div class="cta-btns">
+          <button class="btn btn-dark" type="button" data-open="submitModal">我要投稿</button>
+          <button class="btn btn-ghost" type="button" data-open="shareModal">分享本站</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== S8 页脚 ===== -->
+  <footer class="site-footer" aria-labelledby="footerTitle">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="logo-name" id="footerTitle">纯动力vlog一只miko</span>
+          <p>纯动力vlog一只miko 官方网站 · 品牌版权所有。我们以高清原创影像记录真实生活，为创作者与企业搭建值得信赖的内容生态，持续运营中。</p>
+          <div class="footer-badges">
+            <span>原创正版</span><span>高清内容</span><span>社区共建</span><span>持续运营</span>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>内容入口</h4>
+          <a href="#analyze">品牌解析</a>
+          <a href="#featured">精选内容</a>
+          <a href="#topics">专题企划</a>
+          <a href="#creators">创作者</a>
+        </div>
+        <div class="footer-col">
+          <h4>社区服务</h4>
+          <a href="#voices">用户口碑</a>
+          <a href="#news">企业动态</a>
+          <a href="#faq">常见问答</a>
+          <a href="#top">回到顶部</a>
+        </div>
+        <div class="footer-col">
+          <h4>联系与投稿</h4>
+          <a href="#" data-open="submitModal">投稿入口</a>
+          <a href="#" data-open="feedbackModal">意见反馈</a>
+          <a href="#" data-open="shareModal">分享本站</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 纯动力vlog一只miko 官方网站 · 版权所有 · 品牌原创内容受版权保护</span>
+        <div class="links">
+          <span>品牌备案号：PP-2026-1107</span>
+          <span>内容持续运营中</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</main>
+
+<!-- 回到顶部 -->
+<button class="back-top" id="backTop" type="button" aria-label="回到页面顶部">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<!-- Toast -->
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- 投稿弹窗 -->
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <div class="modal-head">
+      <h3 id="submitTitle">投稿 / 合作入口</h3>
+      <button class="modal-close" type="button" data-close aria-label="关闭">✕</button>
+    </div>
+    <div class="modal-body">
+      <form id="submitForm">
+        <div class="form-row">
+          <label for="sfName">昵称</label>
+          <input id="sfName" type="text" placeholder="你在社区使用的昵称" required>
+        </div>
+        <div class="form-row">
+          <label for="sfType">投稿类型</label>
+          <select id="sfType" required>
+            <option value="原创视频">原创视频投稿</option>
+            <option value="品牌合作">品牌合作</option>
+            <option value="线下活动">线下活动报名</option>
+            <option value="公益影像">公益影像计划</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <label for="sfIdea">选题说明</label>
+          <textarea id="sfIdea" placeholder="用两三句话描述你的选题、拍摄方式与想表达的内容" required></textarea>
+        </div>
+        <button class="btn btn-primary" type="submit" style="width:100%">提交投稿</button>
+        <p class="modal-note">提交后我们会在 7 个工作日内给出反馈。原创、正版、高清内容优先；请勿提交侵犯他人权益的素材。</p>
+      </form>
+    </div>
+  </div>
+</div>
+
+<!-- 分享弹窗 -->
+<div class="modal-mask" id="shareModal" role="dialog" aria-modal="true" aria-labelledby="shareTitle">
+  <div class="modal">
+    <div class="modal-head">
+      <h3 id="shareTitle">分享纯动力vlog一只miko</h3>
+      <button class="modal-close" type="button" data-close aria-label="关闭">✕</button>
+    </div>
+    <div class="modal-body">
+      <p style="margin-bottom:14px">把官方网站推荐给同样喜欢真实记录的朋友。</p>
+      <div class="share-row">
+        <button type="button" data-share="微信">微信</button>
+        <button type="button" data-share="微博">微博</button>
+        <button type="button" data-share="QQ">QQ</button>
+        <button type="button" data-copy>复制链接</button>
+      </div>
+      <p class="modal-note">提示：复制链接后可直接粘贴到聊天窗口。分享不涉及任何第三方请求。</p>
+    </div>
+  </div>
+</div>
+
+<!-- 反馈弹窗 -->
+<div class="modal-mask" id="feedbackModal" role="dialog" aria-modal="true" aria-labelledby="fbTitle">
+  <div class="modal">
+    <div class="modal-head">
+      <h3 id="fbTitle">意见反馈</h3>
+      <button class="modal-close" type="button" data-close aria-label="关闭">✕</button>
+    </div>
+    <div class="modal-body">
+      <form id="feedbackForm">
+        <div class="form-row">
+          <label for="fbType">反馈类型</label>
+          <select id="fbType" required>
+            <option value="内容建议">内容建议</option>
+            <option value="播放问题">播放问题</option>
+            <option value="版权举报">版权举报</option>
+            <option value="其他">其他</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <label for="fbText">详细说明</label>
+          <textarea id="fbText" placeholder="请描述你遇到的问题或建议" required></textarea>
+        </div>
+        <button class="btn btn-primary" type="submit" style="width:100%">提交反馈</button>
+        <p class="modal-note">涉及版权举报请尽量提供具体链接与说明，我们会优先处理。</p>
+      </form>
+    </div>
+  </div>
+</div>
+
+<!-- 作者简介弹窗 -->
+<div class="modal-mask" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+  <div class="modal">
+    <div class="modal-head">
+      <h3 id="authorTitle">创作者简介</h3>
+      <button class="modal-close" type="button" data-close aria-label="关闭">✕</button>
+    </div>
+    <div class="modal-body">
+      <p id="authorInfo" style="font-size:14.5px;line-height:1.85"></p>
+    </div>
+  </div>
+</div>
+
+<!-- 播放提示弹窗 -->
+<div class="modal-mask" id="playModal" role="dialog" aria-modal="true" aria-labelledby="playTitle">
+  <div class="modal">
+    <div class="modal-head">
+      <h3 id="playTitle">正片播放</h3>
+      <button class="modal-close" type="button" data-close aria-label="关闭">✕</button>
+    </div>
+    <div class="modal-body">
+      <p style="margin-bottom:10px"><b>纯动力vlog一只miko</b> 的高清正片正在官网内容库中加载。为保障观看体验，完整版本请前往「精选内容」板块播放。</p>
+      <p class="modal-note">本页为品牌门户展示页，播放能力由官方内容中台提供，支持高清与正版授权观看。</p>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2400);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 搜索提示与筛选反馈 */
+  var searchInput = document.getElementById('siteSearch');
+  var searchHint = document.getElementById('searchHint');
+  var searchBtn = document.getElementById('searchBtn');
+  var suggestions = [
+    '晨跑十二时辰', '一人食厨房收纳', '老街漫游路线', 'vlog创作幕后',
+    '旧物新生手作', '轻户外半日路线', '早餐备菜清单', '创作者访谈'
+  ];
+  function renderHint(kw){
+    var q = (kw || '').trim();
+    var list;
+    if(!q){
+      list = suggestions.slice(0, 5);
+    }else{
+      list = suggestions.filter(function(s){ return s.indexOf(q) !== -1; });
+    }
+    if(list.length === 0){
+      searchHint.innerHTML = '<p class="empty">未找到匹配内容，试试「晨跑」「厨房」或「老街」。</p>';
+    }else{
+      searchHint.innerHTML = list.map(function(s){
+        return '<p data-q="' + s + '">' + (q ? s.replace(q, '<b>' + q + '</b>') : s) + '</p>';
+      }).join('');
+    }
+    searchHint.classList.add('show');
+  }
+  searchInput.addEventListener('input', function(){ renderHint(searchInput.value); });
+  searchInput.addEventListener('focus', function(){ renderHint(searchInput.value); });
+  searchHint.addEventListener('click', function(e){
+    var p = e.target.closest('p[data-q]');
+    if(!p) return;
+    searchInput.value = p.getAttribute('data-q');
+    searchHint.classList.remove('show');
+    showToast('已定位相关内容：' + searchInput.value);
+    var target = document.getElementById('featured');
+    if(target) target.scrollIntoView({behavior:'smooth', block:'start'});
+  });
+  searchBtn.addEventListener('click', function(){
+    var q = searchInput.value.trim();
+    if(!q){
+      showToast('请输入关键词后再搜索');
+      searchInput.focus();
+      return;
+    }
+    renderHint(q);
+    var hit = suggestions.some(function(s){ return s.indexOf(q) !== -1; });
+    showToast(hit ? '找到与「' + q + '」相关的内容' : '暂未匹配，已为你推荐热门内容');
+  });
+  document.addEventListener('click', function(e){
+    if(!e.target.closest('.search-box')) searchHint.classList.remove('show');
+  });
+
+  /* 点赞（评论有用） */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var nEl = btn.querySelector('.n');
+      var n = parseInt(nEl.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      n = liked ? n + 1 : Math.max(0, n - 1);
+      nEl.textContent = n;
+      btn.firstChild.textContent = liked ? '♥ 已赞 ' : '♡ 有用 ';
+    });
+  });
+
+  /* 回复按钮：展开提示 */
+  document.querySelectorAll('[data-reply]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      showToast('回复功能需登录后使用，感谢你的关注');
+    });
+  });
+
+  /* 弹窗通用 */
+  var lastFocus = null;
+  function openModal(id){
+    var m = document.getElementById(id);
+    if(!m) return;
+    lastFocus = document.activeElement;
+    m.classList.add('show');
+    document.body.style.overflow = 'hidden';
+    var focusable = m.querySelector('input, select, textarea, button:not([data-close])');
+    if(focusable) setTimeout(function(){ focusable.focus(); }, 60);
+  }
+  function closeModal(m){
+    m.classList.remove('show');
+    document.body.style.overflow = '';
+    if(lastFocus && lastFocus.focus) lastFocus.focus();
+  }
+  document.querySelectorAll('[data-open]').forEach(function(el){
+    el.addEventListener('click', function(e){
+      e.preventDefault();
+      openModal(el.getAttribute('data-open'));
+    });
+  });
+  document.querySelectorAll('.modal-mask').forEach(function(mask){
+    mask.addEventListener('click', function(e){
+      if(e.target === mask) closeModal(mask);
+    });
+  });
+  document.querySelectorAll('[data-close]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var m = btn.closest('.modal-mask');
+      if(m) closeModal(m);
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      document.querySelectorAll('.modal-mask.show').forEach(closeModal);
+      searchHint.classList.remove('show');
+    }
+  });
+
+  /* 投稿表单 */
+  var submitForm = document.getElementById('submitForm');
+  submitForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('sfName').value.trim();
+    var type = document.getElementById('sfType').value;
+    var idea = document.getElementById('sfIdea').value.trim();
+    if(!name || !idea){
+      showToast('请填写昵称与选题说明');
+      return;
+    }
+    closeModal(document.getElementById('submitModal'));
+    showToast('投稿已提交（' + type + '），7 个工作日内反馈');
+    submitForm.reset();
+  });
+
+  /* 反馈表单 */
+  var feedbackForm = document.getElementById('feedbackForm');
+  feedbackForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var text = document.getElementById('fbText').value.trim();
+    if(!text){
+      showToast('请填写详细说明');
+      return;
+    }
+    closeModal(document.getElementById('feedbackModal'));
+    showToast('反馈已收到，感谢你帮助我们做得更好');
+    feedbackForm.reset();
+  });
+
+  /* 作者简介 */
+  document.querySelectorAll('[data-author]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var info = (btn.getAttribute('data-author') || '').split('|');
+      document.getElementById('authorInfo').innerHTML =
+        '<b>' + (info[0] || '') + '</b><br>' + (info[1] || '');
+      openModal('authorModal');
+    });
+  });
+
+  /* 分享 / 复制链接 */
+  function copyText(text){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      return navigator.clipboard.writeText(text);
+    }
+    return new Promise(function(resolve, reject){
+      try{
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        resolve();
+      }catch(err){ reject(err); }
+    });
+  }
+  document.querySelectorAll('[data-share]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      showToast('已生成' + btn.getAttribute('data-share') + '分享提示，请前往对应应用粘贴');
+    });
+  });
+  document.querySelectorAll('[data-copy]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      copyText('纯动力vlog一只miko 官方网站 - 真实生活的纯动力影像')
+        .then(function(){ showToast('链接信息已复制到剪贴板'); })
+        .catch(function(){ showToast('复制失败，请手动复制'); });
+    });
+  });
+
+  /* 数字滚动 */
+  var counters = document.querySelectorAll('[data-count]');
+  function animateCounter(el){
+    var target = parseInt(el.getAttribute('data-count'), 10) || 0;
+    var suffix = el.querySelector('span') ? el.querySelector('span').outerHTML : '';
+    var start = null;
+    var dur = 1200;
+    function step(ts){
+      if(!start) start = ts;
+      var p = Math.min((ts - start) / dur, 1);
+      var eased = 1 - Math.pow(1 - p, 3);
+      var val = Math.round(target * eased);
+      el.innerHTML = val + suffix;
+      if(p < 1) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  }
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          animateCounter(en.target);
+          io.unobserve(en.target);
+        }
+      });
+    }, {threshold:0.4});
+    counters.forEach(function(c){ io.observe(c); });
+  }else{
+    counters.forEach(animateCounter);
+  }
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520) backTop.classList.add('show');
+    else backTop.classList.remove('show');
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 悬停卡片轻微动效（增强体感） */
+  document.querySelectorAll('.topic-card, .author-card, .index-item').forEach(function(card){
+    card.addEventListener('mouseenter', function(){ card.style.willChange = 'transform'; });
+    card.addEventListener('mouseleave', function(){ card.style.willChange = ''; });
+  });
+
+  /* 锚点滚动时自动收起移动导航 */
+  document.querySelectorAll('a[href^="#"]').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(mainNav.classList.contains('open')) mainNav.classList.remove('open');
+    });
+  });
+})();
+</script>
+</body>
+  </html>
